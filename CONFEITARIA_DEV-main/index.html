@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Doce Encanto - Confeitaria artesanal com bolos, brigadeiros gourmet e doces feitos com carinho." />
+  <title>Doce Encanto • Confeitaria Artesanal</title>
+
+  <!-- Google Fonts: Playfair (display) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Ícones (Font Awesome) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =================== HEADER =================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo">
+        <span class="logo__icon"><i class="fa-solid fa-cake-candles"></i></span>
+        <span class="logo__text">Doce <em>Encanto</em></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link">Início</a></li>
+          <li><a href="#produtos" class="nav__link">Produtos</a></li>
+          <li><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li><a href="#depoimentos" class="nav__link">Depoimentos</a></li>
+          <li><a href="#contato" class="nav__link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary header__cta" href="#" data-whatsapp data-message="Olá! Gostaria de fazer um pedido na Doce Encanto 🍰">
+        <i class="fa-brands fa-whatsapp"></i> Fazer Pedido
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =================== HERO =================== -->
+  <section class="hero" id="inicio">
+    <div class="hero__overlay"></div>
+    <div class="container hero__content reveal">
+      <span class="hero__eyebrow">Confeitaria Artesanal</span>
+      <h1 class="hero__title">Doces que transformam <em>momentos</em> em memórias</h1>
+      <p class="hero__subtitle">
+        Cada criação é feita à mão, com ingredientes selecionados e o carinho que seu momento especial merece.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary btn--lg" href="#" data-whatsapp data-message="Olá! Quero encomendar um doce especial 💕">
+          <i class="fa-brands fa-whatsapp"></i> Encomendar agora
+        </a>
+        <a class="btn btn--ghost btn--lg" href="#produtos">Ver produtos</a>
+      </div>
+      <div class="hero__badge">
+        <i class="fa-solid fa-seedling"></i>
+        <span>Produção artesanal &nbsp;|&nbsp; Ingredientes selecionados</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== PRODUTOS =================== -->
+  <section class="section" id="produtos">
+    <div class="container">
+      <header class="section__header reveal">
+        <span class="section__eyebrow">Nosso cardápio</span>
+        <h2 class="section__title">Sabores que <em>encantam</em></h2>
+        <p class="section__lead">Receitas autorais feitas com técnica, afeto e ingredientes de primeira.</p>
+      </header>
+
+      <div class="grid grid--products">
+        <!-- Card 1 -->
+        <article class="card reveal">
+          <div class="card__media">
+            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800&q=80" alt="Bolo de pote" loading="lazy" />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Bolo de Pote</h3>
+            <p class="card__text">Camadas cremosas de bolo fofinho e recheios irresistíveis em embalagem prática.</p>
+            <a href="#" class="card__link" data-whatsapp data-message="Olá! Tenho interesse no Bolo de Pote 🍰">Pedir agora <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card reveal">
+          <div class="card__media">
+            <img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=800&q=80" alt="Brigadeiro gourmet" loading="lazy" />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Brigadeiro Gourmet</h3>
+            <p class="card__text">Sabores autorais como pistache, ninho com Nutella, maracujá e chocolate belga.</p>
+            <a href="#" class="card__link" data-whatsapp data-message="Olá! Quero encomendar brigadeiros gourmet 🍫">Pedir agora <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card reveal">
+          <div class="card__media">
+            <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?w=800&q=80" alt="Bolo personalizado" loading="lazy" />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Bolo Personalizado</h3>
+            <p class="card__text">Para casamentos, aniversários e datas únicas — design exclusivo para você.</p>
+            <a href="#" class="card__link" data-whatsapp data-message="Olá! Quero um bolo personalizado para uma data especial 🎂">Pedir agora <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="card reveal">
+          <div class="card__media">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800&q=80" alt="Doces finos" loading="lazy" />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Doces Finos</h3>
+            <p class="card__text">Mesa completa para festas com mini delícias decoradas peça por peça.</p>
+            <a href="#" class="card__link" data-whatsapp data-message="Olá! Quero saber sobre doces finos para festa ✨">Pedir agora <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="card reveal">
+          <div class="card__media">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800&q=80" alt="Macarons" loading="lazy" />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Macarons</h3>
+            <p class="card__text">Crocância delicada e recheios cremosos em uma paleta de cores e sabores.</p>
+            <a href="#" class="card__link" data-whatsapp data-message="Olá! Tenho interesse nos macarons 💕">Pedir agora <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="card reveal">
+          <div class="card__media">
+            <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=800&q=80" alt="Cheesecake" loading="lazy" />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Cheesecake Artesanal</h3>
+            <p class="card__text">Base crocante, creme aveludado e calda de frutas vermelhas feita na casa.</p>
+            <a href="#" class="card__link" data-whatsapp data-message="Olá! Quero encomendar um cheesecake 🍓">Pedir agora <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== SOBRE =================== -->
+  <section class="section section--alt" id="sobre">
+    <div class="container about">
+      <div class="about__media reveal">
+        <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=900&q=80" alt="Confeiteira preparando doces artesanais" loading="lazy" />
+        <div class="about__badge">
+          <span class="about__badge-num">+8</span>
+          <span class="about__badge-text">anos adoçando<br />histórias</span>
+        </div>
+      </div>
+      <div class="about__content reveal">
+        <span class="section__eyebrow">Nossa história</span>
+        <h2 class="section__title">Feito à mão, com <em>alma</em></h2>
+        <p>
+          A <strong>Doce Encanto</strong> nasceu na cozinha de casa, do desejo de transformar receitas
+          de família em experiências inesquecíveis. Cada bolo, cada brigadeiro e cada detalhe é
+          pensado para emocionar.
+        </p>
+        <p>
+          Trabalhamos apenas com ingredientes selecionados, técnicas artesanais e muito carinho —
+          porque acreditamos que doce de verdade se sente no primeiro sabor.
+        </p>
+        <ul class="about__list">
+          <li><i class="fa-solid fa-leaf"></i> Ingredientes naturais e selecionados</li>
+          <li><i class="fa-solid fa-heart"></i> Receitas autorais feitas à mão</li>
+          <li><i class="fa-solid fa-truck"></i> Entrega cuidadosa em embalagem premium</li>
+        </ul>
+        <a class="btn btn--primary" href="#" data-whatsapp data-message="Olá! Gostaria de conhecer melhor a Doce Encanto ✨">
+          <i class="fa-brands fa-whatsapp"></i> Falar com a confeiteira
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== DEPOIMENTOS =================== -->
+  <section class="section" id="depoimentos">
+    <div class="container">
+      <header class="section__header reveal">
+        <span class="section__eyebrow">Depoimentos</span>
+        <h2 class="section__title">Quem prova, se <em>apaixona</em></h2>
+      </header>
+
+      <div class="grid grid--testimonials">
+        <article class="testimonial reveal">
+          <div class="testimonial__stars" aria-label="5 estrelas">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>"Os bolos são simplesmente perfeitos! Sabor, apresentação e atendimento impecáveis. Já virei cliente fiel."</p>
+          <footer><strong>Marina Costa</strong><span>Casamento</span></footer>
+        </article>
+
+        <article class="testimonial reveal">
+          <div class="testimonial__stars" aria-label="5 estrelas">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>"Encomendei brigadeiros gourmet para o aniversário da minha filha e foi o sucesso da festa. Sabor incrível!"</p>
+          <footer><strong>Júlia Almeida</strong><span>Aniversário infantil</span></footer>
+        </article>
+
+        <article class="testimonial reveal">
+          <div class="testimonial__stars" aria-label="5 estrelas">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>"Atendimento humano, entrega no horário e doces de outro mundo. Recomendo de olhos fechados!"</p>
+          <footer><strong>Rafael Lima</strong><span>Evento corporativo</span></footer>
+        </article>
+
+        <article class="testimonial reveal">
+          <div class="testimonial__stars" aria-label="5 estrelas">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>"O bolo personalizado superou todas as expectativas. Lindo e delicioso, do jeitinho que eu sonhei."</p>
+          <footer><strong>Camila Souza</strong><span>Chá de bebê</span></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== CONTATO =================== -->
+  <section class="section section--alt" id="contato">
+    <div class="container contact">
+      <div class="contact__content reveal">
+        <span class="section__eyebrow">Fale com a gente</span>
+        <h2 class="section__title">Vamos adoçar seu <em>momento</em>?</h2>
+        <p>Faça seu pedido agora mesmo pelo WhatsApp. Atendimento rápido e personalizado.</p>
+
+        <a class="btn btn--whatsapp btn--lg" href="#" data-whatsapp data-message="Olá! Quero fazer um pedido na Doce Encanto 💕">
+          <i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp
+        </a>
+
+        <ul class="contact__info">
+          <li><i class="fa-solid fa-location-dot"></i> São Paulo • SP — entregas na região</li>
+          <li><i class="fa-solid fa-clock"></i> Seg a Sáb • 09h às 19h</li>
+          <li><i class="fa-solid fa-envelope"></i> contato@doceencanto.com.br</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================== FOOTER =================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#inicio" class="logo logo--light">
+        <span class="logo__icon"><i class="fa-solid fa-cake-candles"></i></span>
+        <span class="logo__text">Doce <em>Encanto</em></span>
+      </a>
+
+      <nav class="footer__social" aria-label="Redes sociais">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#" data-whatsapp data-message="Olá! Vim pelo site 💕" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </nav>
+
+      <p class="footer__copy">© <span id="year"></span> Doce Encanto • Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp -->
+  <a href="#" class="float-wpp" data-whatsapp data-message="Olá! Quero fazer um pedido 💕" aria-label="Falar no WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
